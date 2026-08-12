@@ -231,9 +231,15 @@ nav a:hover{
    CONTACT (PREMIUM DARK)
 ======================= */
 #contact{
-  background:rgba(17,17,17,0.82);
-  backdrop-filter:blur(8px);
-  -webkit-backdrop-filter:blur(8px);
+  background:
+    linear-gradient(rgba(0,0,0,0.75), rgba(0,0,0,0.75)),
+    url("img/Lovely-contact.png");
+
+  background-size:cover;
+  background-position:center;
+  background-repeat:no-repeat;
+
+  padding:90px 0;
 }
 
 #contact h2{
