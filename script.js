@@ -57,3 +57,5 @@ lightbox.addEventListener("click", (e) => {
     lightbox.style.display = "none";
   }
 });
+
+document.getElementById('year').textContent = new Date().getFullYear();
