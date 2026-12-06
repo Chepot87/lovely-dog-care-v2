@@ -83,3 +83,19 @@ footer a { color: var(--ink); text-underline-offset: .22em; }
   nav a[aria-current="page"] { display: none; }
   h1 { font-size: clamp(2.5rem, 13vw, 3rem); }
 }
+
+/* Homepage editorial additions: keep detail on the dedicated pages. */
+.welcome-tagline { margin-bottom: .65rem; color: var(--ink); font-size: clamp(1.25rem, 2vw, 1.6rem); font-weight: 720; line-height: 1.25; letter-spacing: -.035em; }
+.home-gallery { border-top: 1px solid var(--rule); padding-block: clamp(2rem, 5vw, 4rem); }
+.section-heading { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: .65rem 1.5rem; margin-bottom: 1.35rem; }
+.eyebrow { color: var(--mint); font-size: .78rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; margin-bottom: .5rem; }
+.section-heading h2, .home-contact h2 { font-size: clamp(1.85rem, 3.6vw, 3rem); line-height: 1.12; letter-spacing: -.055em; }
+.home-gallery-grid { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: clamp(.65rem, 2vw, 1.25rem); }
+.home-gallery-grid img { width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; object-position: center; border-radius: 1rem; background: var(--rule); }
+.home-contact { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1.25rem 2rem; margin-bottom: clamp(2rem, 5vw, 4rem); padding: clamp(1.4rem, 4vw, 2.75rem); border: 1px solid var(--rule); border-radius: 1.25rem; background: #1b342c; }
+.home-contact p:not(.eyebrow) { color: var(--muted); margin-top: .65rem; line-height: 1.5; max-width: 42ch; }
+@media (max-width: 40rem) {
+  .home-gallery-grid { grid-template-columns: repeat(2, minmax(0,1fr)); }
+  .home-gallery-grid img:last-child { grid-column: 1 / -1; aspect-ratio: 2 / 1; }
+  .home-contact { border-radius: 1rem; }
+}
