@@ -45,21 +45,62 @@
 <!-- =======================
      HERO
 ======================= -->
-<section class="hero reveal">
+<main>
+<section class="hero">
   <div class="container hero-grid">
 
     <div class="hero-text">
-      <h1>Grooming con amor para perritos felices 🐶</h1>
-      <p>Baño, corte, daycare y cuidado premium con enfoque calmado y familiar.</p>
+      <a class="meet-franci" href="conoceme.html">
+        <img src="img/franci.jpg" alt="" width="64" height="64">
+        Conoce a Franci
+      </a>
+      <h1>¿Me presentas a tu perrito?</h1>
+      <p>Soy Franci. En Lovely Dog Care me encargo de su baño, su corte y su cuido.
+        Cuéntame cómo es tu perro y qué le ayuda a sentirse en casa.</p>
 
       <div class="hero-buttons">
-        <a class="btn primary" href="#booking">Reservar ahora</a>
-        <a class="btn ghost" href="#services">Ver servicios</a>
+        <a class="btn primary" href="https://www.instagram.com/lovely_dog_care/">Escríbeme por Instagram</a>
+        <a class="gallery-link" href="#gallery">Ver los perritos <span aria-hidden="true">↓</span></a>
       </div>
     </div>
 
     <div class="hero-image">
-      <img src="img/perro1.png" alt="Dog grooming">
+      <img src="img/perro1.png" alt="Perrito de pelo oscuro con pañuelo azul mirando a la cámara" width="510" height="553">
+    </div>
+
+  </div>
+</section>
+
+
+<!-- =======================
+     GALLERY (REAL TRUST)
+======================= -->
+<section id="gallery" class="section reveal">
+  <div class="container">
+
+    <h2>Los perritos de Lovely</h2>
+
+    <div class="gallery-grid">
+
+      <button type="button" class="gallery-item" aria-haspopup="dialog" aria-label="Ampliar foto: perrito de pelo largo con un pañuelo de colores">
+        <img src="img/perro2.png" alt="Perrito de pelo largo con un pañuelo de colores" loading="lazy">
+      </button>
+      <button type="button" class="gallery-item" aria-haspopup="dialog" aria-label="Ampliar foto: perrito de pelo rizado con un pañuelo azul">
+        <img src="img/perro3.png" alt="Perrito de pelo rizado con un pañuelo azul" loading="lazy">
+      </button>
+      <button type="button" class="gallery-item" aria-haspopup="dialog" aria-label="Ampliar foto: perrito blanco de orejas marrones con lazo rosa">
+        <img src="img/perro4.png" alt="Perrito blanco de orejas marrones con lazo rosa" loading="lazy">
+      </button>
+      <button type="button" class="gallery-item" aria-haspopup="dialog" aria-label="Ampliar foto: perrito blanco de orejas paradas en la grama">
+        <img src="img/perro5.png" alt="Perrito blanco de orejas paradas en la grama" loading="lazy">
+      </button>
+      <button type="button" class="gallery-item" aria-haspopup="dialog" aria-label="Ampliar foto: perrito de pelo oscuro con un pañuelo rosa">
+        <img src="img/perro6.png" alt="Perrito de pelo oscuro con un pañuelo rosa" loading="lazy">
+      </button>
+      <button type="button" class="gallery-item" aria-haspopup="dialog" aria-label="Ampliar foto: perro de pelo dorado al aire libre">
+        <img src="img/perro7.png" alt="Perro de pelo dorado al aire libre" loading="lazy">
+      </button>
+
     </div>
 
   </div>
@@ -90,30 +131,6 @@
         <h3>Estética Canina</h3>
         <p>Looks personalizados por raza.</p>
       </div>
-
-    </div>
-
-  </div>
-</section>
-
-
-<!-- =======================
-     GALLERY (REAL TRUST)
-======================= -->
-<section id="gallery" class="section reveal">
-  <div class="container">
-
-    <h2>Our Happy Dogs 🐶</h2>
-    <p>Clientes reales que confían en nosotros</p>
-
-    <div class="gallery-grid">
-
-      <div class="gallery-item"><img src="img/perro2.png" alt=""></div>
-      <div class="gallery-item"><img src="img/perro3.png" alt=""></div>
-      <div class="gallery-item"><img src="img/perro4.png" alt=""></div>
-      <div class="gallery-item"><img src="img/perro5.png" alt=""></div>
-      <div class="gallery-item"><img src="img/perro6.png" alt=""></div>
-      <div class="gallery-item"><img src="img/perro7.png" alt=""></div>
 
     </div>
 
@@ -153,35 +170,15 @@
 
 
 <!-- =======================
-     BOOKING (CALENDLY + STRIPE)
+     BOOKING
 ======================= -->
 <section id="booking" class="section reveal">
-  <div class="container">
-
-    <h2>Reservas & Pagos</h2>
-
-    <div class="booking">
-
-      <div class="box">
-        <h3>Agenda tu cita</h3>
-
-        <iframe src="https://calendly.com/norvakweb/consultation-call" frameborder="0"></iframe>
-      </div>
-
-      <div class="box">
-        <h3>Pago seguro</h3>
-        <p>Reserva con tarjeta</p>
-
-        <button class="btn primary full">Pagar con Stripe</button>
-
-        <small>Pago seguro y rápido</small>
-      </div>
-
-    </div>
-
+  <div class="container booking-note">
+    <h2>Hablemos de su primera visita</h2>
+    <p>¿Cómo se llama tu perrito? Dime qué servicio buscas y qué día tienes en mente para consultar disponibilidad.</p>
+    <a class="btn primary" href="https://www.instagram.com/lovely_dog_care/">Escríbeme por Instagram</a>
   </div>
 </section>
-
 
 <!-- =======================
      CONTACT (CONVERSION BLOCK)
@@ -217,6 +214,8 @@
 </section>
 
 
+</main>
+
 <!-- =======================
      FOOTER
 ======================= -->
@@ -247,18 +246,10 @@
    <img src="img/whatsapp-logo.png" alt="WhatsApp">
 </a>
 
-<!-- Sticky CTA -->
-<a href="#booking" class="sticky-cta">
-  Book Now 🐶
-</a>
-
-<!-- Scroll animation + interactions -->
-
-
-<div class="lightbox" id="lightbox">
-  <span class="lightbox-close">&times;</span>
-  <img src="" alt="Imagen grande" id="lightbox-img">
-</div>
+<dialog class="lightbox" aria-label="Foto ampliada de la galería">
+  <button type="button" class="lightbox-close" aria-label="Cerrar foto" autofocus>×</button>
+  <img alt="">
+</dialog>
 <script src="script.js"></script>
 </body>
 </html>

@@ -1,61 +1,34 @@
-document.addEventListener("DOMContentLoaded", () => {
+const lightbox = document.querySelector(".lightbox");
+const enlargedPhoto = lightbox.querySelector("img");
 
-  /* =======================
-     CLICK TRACKING (DEV MODE)
-  ======================= */
-  document.querySelectorAll("a").forEach(link => {
-    link.addEventListener("click", () => {
-      console.log("CLICKED:", link.href);
-    });
+document.querySelectorAll(".gallery-item").forEach(button => {
+  button.addEventListener("click", () => {
+    const photo = button.querySelector("img");
+    enlargedPhoto.src = photo.src;
+    enlargedPhoto.alt = photo.alt;
+    lightbox.showModal();
   });
+});
 
-  /* =======================
-     SCROLL REVEAL (PREMIUM OBSERVER)
-  ======================= */
-  const reveals = document.querySelectorAll(".reveal");
+lightbox.querySelector(".lightbox-close").addEventListener("click", () => lightbox.close());
+lightbox.addEventListener("click", event => {
+  if (event.target === lightbox) lightbox.close();
+});
 
-  const observer = new IntersectionObserver((entries, observer) => {
-
+if ("IntersectionObserver" in window && !matchMedia("(prefers-reduced-motion: reduce)").matches) {
+  const observer = new IntersectionObserver(entries => {
     entries.forEach(entry => {
-
-      if (!entry.isIntersecting) return;
-
-      entry.target.classList.add("active");
-
-      // optional: stop observing after reveal (more performance + “Apple feel”)
-      observer.unobserve(entry.target);
-
+      if (entry.isIntersecting) {
+        entry.target.classList.add("active");
+        observer.unobserve(entry.target);
+      }
     });
-
-  }, {
-    threshold: 0.15,
-    rootMargin: "0px 0px -50px 0px"
   });
 
-  reveals.forEach(el => observer.observe(el));
-
-});
-
-const galleryImages = document.querySelectorAll(".gallery-item img");
-const lightbox = document.getElementById("lightbox");
-const lightboxImg = document.getElementById("lightbox-img");
-const lightboxClose = document.querySelector(".lightbox-close");
-
-galleryImages.forEach(img => {
-  img.addEventListener("click", () => {
-    lightbox.style.display = "flex";
-    lightboxImg.src = img.src;
+  document.querySelectorAll(".reveal").forEach(section => {
+    section.classList.add("reveal-pending");
+    observer.observe(section);
   });
-});
+}
 
-lightboxClose.addEventListener("click", () => {
-  lightbox.style.display = "none";
-});
-
-lightbox.addEventListener("click", (e) => {
-  if (e.target === lightbox) {
-    lightbox.style.display = "none";
-  }
-});
-
-document.getElementById('year').textContent = new Date().getFullYear();
+document.getElementById("year").textContent = new Date().getFullYear();
