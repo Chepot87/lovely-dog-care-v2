@@ -2,66 +2,52 @@
 <html lang="es">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Conóceme | Lovely Dog Care</title>
-
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&amp;display=swap" rel="stylesheet">
-
-  <!-- CSS -->
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&amp;display=swap">
   <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
 </head>
-<body class="about-page">
-
-  <!-- HEADER -->
+<body>
   <header class="header">
     <div class="container nav">
-
-      <a href="index.html">
-        <img src="img/logo.png" alt="Lovely Dog Care Logo" class="logo">
-      </a>
-
-      <nav>
-        <a href="conoceme.html">Conóceme</a>
-        <a href="index.html#services">Servicios</a>
-        <a href="index.html#gallery">Galería</a>
-        <a href="index.html#booking">Reservas</a>
-        <a href="index.html#contact">Contacto</a>
+      <a href="index.html" aria-label="Lovely Dog Care, inicio"><img src="img/logo.png" alt="" class="logo"></a>
+      <nav aria-label="Navegación principal">
+        <a href="index.html">Inicio</a>
+        <a href="conoceme.html" aria-current="page">Conóceme</a>
+        <a href="servicios.html">Servicios</a>
+        <a href="galeria.html">Galería</a>
+        <a href="contacto.html">Contacto</a>
       </nav>
-
     </div>
   </header>
 
-  <!-- MAIN CONTENT -->
-<main class="about-main about-section">
-  <div class="container about-grid">
+  <main class="inner-page">
+    <div class="container about-grid">
 
-    <div class="about-photo">
-      <img src="img/franci.jpg" alt="Francis con sus perritos" width="206" height="206">
-    </div>
+        <div class="about-photo">
+          <img src="img/franci.jpg" alt="Francis con sus perritos" width="206" height="206">
+        </div>
 
-    <div class="about-content">
-      <h1>Conóceme</h1>
+        <div class="about-content">
+          <h1>Conóceme</h1>
 
-      <p>Soy Francis, y Lovely Dog Care nació de mi amor por los perritos. Para mí, cada perrito merece sentirse seguro, tranquilo y querido, como si estuviera en casa. Por eso cuido cada detalle: su comodidad, su rutina y, sobre todo, su bienestar.</p>
+          <p>Soy Francis, y Lovely Dog Care nació de mi amor por los perritos. Para mí, cada perrito merece sentirse seguro, tranquilo y querido, como si estuviera en casa. Por eso cuido cada detalle: su comodidad, su rutina y, sobre todo, su bienestar.</p>
 
-      <p>Si es su primera vez con nosotros, les tengo listo un regalito de bienvenida, porque quiero que se sientan a gusto desde el primer día.</p>
+          <p>Si es su primera vez con nosotros, les tengo listo un regalito de bienvenida, porque quiero que se sientan a gusto desde el primer día.</p>
 
-      <p>Me encanta verlos salir contentos de su grooming, disfrutar su estadía y compartir con sus amiguitos, y que sus familias confíen en mí con mucho amor y dedicación. Gracias por las recomendaciones y por la confianza que nos brindan.</p>
+          <p>Me encanta verlos salir contentos de su grooming, disfrutar su estadía y compartir con sus amiguitos, y que sus familias confíen en mí con mucho amor y dedicación. Gracias por las recomendaciones y por la confianza que nos brindan.</p>
 
-      <a href="https://www.instagram.com/lovely_dog_care" class="btn primary">Escríbeme por Instagram</a>
-    </div>
+        </div>
 
-  </div>
-</main>
+      </div>
+  </main>
 
-  <!-- FOOTER -->
   <footer class="footer">
     <div class="container">
-      <p>© 2026 Lovely Dog Care. All rights reserved.</p>
-      <p>Made with love for happy dogs 🐶</p>
+      <p>© <span id="year">2026</span> Lovely Dog Care. Todos los derechos reservados.</p>
+      <p>Diseñado por <a href="https://chepot87.github.io/Norvak-Links/">Norvak Web</a></p>
     </div>
   </footer>
-
 </body>
 </html>
