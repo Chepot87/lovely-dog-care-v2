@@ -457,13 +457,13 @@ nav a{
 .about-grid{
   display:grid;
   max-width:900px;
-  grid-template-columns:minmax(0,206px) minmax(0,1fr);
+  grid-template-columns:minmax(0,300px) minmax(0,1fr);
   gap:40px;
   align-items:center;
 }
 
 .about-photo img{
-  width:206px;
+  width:300px;
   max-width:100%;
   height:auto;
   margin-inline:auto;
