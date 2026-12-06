@@ -33,7 +33,6 @@
       <a href="conoceme.html">Conóceme</a>
       <a href="#services">Servicios</a>
       <a href="#gallery">Galería</a>
-      <a href="#pricing">Precios</a>
       <a href="#booking">Reservas</a>
       <a href="#contact">Contacto</a>
     </nav>
@@ -50,16 +49,15 @@
   <div class="container hero-grid">
 
     <div class="hero-text">
-      <a class="meet-franci" href="conoceme.html">
+      <a class="meet-francis" href="conoceme.html">
         <img src="img/franci.jpg" alt="" width="64" height="64">
-        Conoce a Franci
+        Conoce a Francis
       </a>
-      <h1>¿Me presentas a tu perrito?</h1>
-      <p>Soy Franci. En Lovely Dog Care me encargo de su baño, su corte y su cuido.
-        Cuéntame cómo es tu perro y qué le ayuda a sentirse en casa.</p>
+      <h1>Tu perrito, cuidado con amor, como en casa.</h1>
+      <p>Baño, corte, estadía y pet taxi en Winter Haven, con calma, paciencia y mucho cariño.</p>
 
       <div class="hero-buttons">
-        <a class="btn primary" href="https://www.instagram.com/lovely_dog_care/">Escríbeme por Instagram</a>
+        <a class="btn primary" href="https://www.instagram.com/lovely_dog_care">Escríbeme por Instagram</a>
         <a class="gallery-link" href="#gallery">Ver los perritos <span aria-hidden="true">↓</span></a>
       </div>
     </div>
@@ -101,6 +99,66 @@
         <img src="img/perro7.png" alt="Perro de pelo dorado al aire libre" loading="lazy">
       </button>
 
+      <!-- Al recibir cada original, cambia su estado a "ready".
+           Para Max y Bella, espera también la confirmación de Francis. -->
+      <figure class="gallery-entry" data-photo-status="pending">
+        <div class="pending-photo">
+          <span>foto pendiente</span>
+        </div>
+        <template>
+          <button type="button" class="gallery-item" aria-haspopup="dialog">
+            <img src="img/mia.jpg" alt="Mia, una Boston Terrier marrón y blanca con una bandana rosa, sentada en la mesa de grooming después de su primera estadía en Lovely Dog Care.">
+          </button>
+        </template>
+        <figcaption>Mia 💜 en su primera estadía con nosotros — a gusto desde el primer día.</figcaption>
+      </figure>
+      <figure class="gallery-entry" data-photo-status="provisional">
+        <div class="pending-photo">
+          <span>foto pendiente</span>
+          <small>Selección provisional</small>
+        </div>
+        <template>
+          <button type="button" class="gallery-item" aria-haspopup="dialog">
+            <img src="img/max.jpg" alt="Max, un beagle con una bandana azul de frutas, sentado en la mesa de grooming en Lovely Dog Care.">
+          </button>
+        </template>
+        <figcaption>Max 💙 tranquilo en su día de grooming.</figcaption>
+      </figure>
+      <figure class="gallery-entry" data-photo-status="pending">
+        <div class="pending-photo">
+          <span>foto pendiente</span>
+        </div>
+        <template>
+          <button type="button" class="gallery-item" aria-haspopup="dialog">
+            <img src="img/paulette-francis.jpg" alt="Francis en el auto con Paulette, una poodle blanca, durante su traslado para su estadía en Lovely Dog Care.">
+          </button>
+        </template>
+        <figcaption>Paulette 💜 nos visita desde Deltona para su estadía.</figcaption>
+      </figure>
+      <figure class="gallery-entry" data-photo-status="pending">
+        <div class="pending-photo">
+          <span>foto pendiente</span>
+        </div>
+        <template>
+          <button type="button" class="gallery-item" aria-haspopup="dialog">
+            <img src="img/pitbull-gris.jpg" alt="Un pit bull gris con arnés asomándose entre los asientos delanteros del auto junto a Francis, en un traslado de Lovely Dog Care.">
+          </button>
+        </template>
+        <figcaption>De paseo en pet taxi 🐶</figcaption>
+      </figure>
+      <figure class="gallery-entry" data-photo-status="provisional">
+        <div class="pending-photo">
+          <span>foto pendiente</span>
+          <small>Selección provisional</small>
+        </div>
+        <template>
+          <button type="button" class="gallery-item" aria-haspopup="dialog">
+            <img src="img/bella-pug.jpg" alt="Bella, una pug color crema con collar floral, sentada junto a un perrito negro, mirando a la cámara en casa.">
+          </button>
+        </template>
+        <figcaption>Bella 🐶 mirando a la cámara con su amiguito.</figcaption>
+      </figure>
+
     </div>
 
   </div>
@@ -118,56 +176,23 @@
     <div class="grid">
 
       <div class="card">
-        <h3>Paseo & Daycare</h3>
-        <p>Cuidado y socialización.</p>
+        <h3>Baño &amp; Grooming</h3>
+        <p>Baño y corte para tu perrito.</p>
       </div>
 
       <div class="card">
-        <h3>Baño & Grooming</h3>
-        <p>Higiene completa y estilo.</p>
+        <h3>Estadía</h3>
+        <p>Un lugar para quedarse y compartir con sus amiguitos. En su primera visita, le espera un regalito de bienvenida.</p>
       </div>
 
       <div class="card">
-        <h3>Estética Canina</h3>
-        <p>Looks personalizados por raza.</p>
+        <h3>Pet Taxi</h3>
+        <p>¿Tu perrito necesita traslado? Escríbeme para coordinar su viaje.</p>
       </div>
 
     </div>
-
   </div>
 </section>
-
-
-<!-- =======================
-     PRICING
-======================= -->
-<section id="pricing" class="section soft reveal">
-  <div class="container">
-
-    <h2>Precios</h2>
-
-    <div class="grid">
-
-      <div class="price">
-        <h3>Paseo</h3>
-        <p>$15</p>
-      </div>
-
-      <div class="price">
-        <h3>Daycare</h3>
-        <p>$40</p>
-      </div>
-
-      <div class="price">
-        <h3>Grooming</h3>
-        <p>$60</p>
-      </div>
-
-    </div>
-
-  </div>
-</section>
-
 
 <!-- =======================
      BOOKING
@@ -176,7 +201,7 @@
   <div class="container booking-note">
     <h2>Hablemos de su primera visita</h2>
     <p>¿Cómo se llama tu perrito? Dime qué servicio buscas y qué día tienes en mente para consultar disponibilidad.</p>
-    <a class="btn primary" href="https://www.instagram.com/lovely_dog_care/">Escríbeme por Instagram</a>
+    <a class="btn primary" href="https://www.instagram.com/lovely_dog_care">Escríbeme por Instagram</a>
   </div>
 </section>
 
@@ -188,27 +213,11 @@
 
     <h2>Contacto</h2>
 
-    <div class="grid">
-
-      <a class="contact" href="https://wa.me/18633606475?text=Hola%20quiero%20info%20🐶" target="_blank">
-       <i class="fa-brands fa-whatsapp"></i>
-        <h4>WhatsApp</h4>
-        <p>+1 863 360 6475</p>
-      </a>
-
-      <a class="contact" href="mailto:email@lovelydogcare.com">
-        <i class="fa fa-envelope"></i>
-        <h4>Email</h4>
-        <p>email@lovelydogcare.com</p>
-      </a>
-
-<a class="contact" href="https://instagram.com/lovely_dog_care" target="_blank">
-  <i class="fa-brands fa-instagram"></i>
-  <h4>Instagram</h4>
-  <p>@lovely_dog_care</p>
-</a>
-
-    </div>
+    <a class="contact" href="https://www.instagram.com/lovely_dog_care">
+      <i class="fa-brands fa-instagram" aria-hidden="true"></i>
+      <span>Escríbeme por Instagram</span>
+      <span>@lovely_dog_care</span>
+    </a>
 
   </div>
 </section>
@@ -235,16 +244,8 @@
 </footer>
 
 
-<!-- =======================
-     FLOATING ACTIONS
-======================= -->
-
-<!-- WhatsApp floating -->
-<a href="https://wa.me/18633606475?text=Hola%20quiero%20info%20🐶"
-   class="whatsapp-float"
-   target="_blank">
-   <img src="img/whatsapp-logo.png" alt="WhatsApp">
-</a>
+<!-- TODO: Solo si Francis confirma el número y el canal para citas, cambiar el CTA a
+     "Escríbeme por WhatsApp": https://wa.me/18633606475?text=Hola%20quiero%20info%20🐶 -->
 
 <dialog class="lightbox" aria-label="Foto ampliada de la galería">
   <button type="button" class="lightbox-close" aria-label="Cerrar foto" autofocus>×</button>

@@ -95,7 +95,7 @@ nav a:hover{
   align-items:center;
 }
 
-.meet-franci{
+.meet-francis{
   display:inline-flex;
   align-items:center;
   gap:10px;
@@ -105,14 +105,14 @@ nav a:hover{
   text-underline-offset:4px;
 }
 
-.meet-franci img{
+.meet-francis img{
   border-radius:50%;
   border:3px solid white;
 }
 
 .hero h1{
-  max-width:13ch;
-  font-size:clamp(2.5rem, 5vw, 4.5rem);
+  max-width:16ch;
+  font-size:clamp(2.25rem, 4.6vw, 4rem);
   line-height:1.06;
   letter-spacing:-0.045em;
   color:#33262a;
@@ -215,8 +215,7 @@ nav a:hover{
 /* =======================
    CARDS
 ======================= */
-.card,
-.price{
+.card{
   background:rgba(255,255,255,0.76);
   padding:22px;
   border-radius:18px;
@@ -227,13 +226,12 @@ nav a:hover{
   transition:all .25s ease;
 }
 
-.card:hover,
-.price:hover{
+.card:hover{
   transform:translateY(-6px);
   box-shadow:0 18px 40px rgba(0,0,0,0.12);
 }
 
-.price h3{
+.card h3{
   margin-bottom:10px;
 }
 
@@ -274,11 +272,9 @@ nav a:hover{
   margin-bottom:30px;
 }
 
-#contact .grid{
-  grid-template-columns:repeat(3,1fr);
-}
-
 .contact{
+  max-width:22rem;
+  margin-inline:auto;
   text-decoration:none;
   color:inherit;
 
@@ -314,15 +310,13 @@ nav a:hover{
   border-radius:12px;
 }
 
-.contact h4{
-  color:#fff;
-  margin:0;
+.contact span:first-of-type{
+  font-weight:600;
 }
 
-.contact p{
+.contact span:last-of-type{
   color:#ddd;
-  margin:0;
-  font-size:14px;
+  font-size:0.9rem;
 }
 
 /* =======================
@@ -360,43 +354,6 @@ nav a:hover{
 }
 
 /* =======================
-   FLOATING WHATSAPP
-======================= */
-.whatsapp-float{
-  position:fixed;
-  bottom:22px;
-  right:22px;
-  width:60px;
-  height:60px;
-
-  background:#25d36500;
-  color:white;
-  font-size:26px;
-
-  display:flex;
-  align-items:center;
-  justify-content:center;
-
-  border-radius:50%;
-  box-shadow:0 15px 35px rgba(0,0,0,0.2);
-
-  z-index:9999;
-
-  transition:all .2s ease;
-}
-
-.whatsapp-float img{
-  width:34px;
-  height:34px;
-  object-fit:contain;
-  display:block;
-}
-
-.whatsapp-float:hover{
-  transform:scale(1.1);
-}
-
-/* =======================
    GALLERY (CLEAN + PREMIUM)
 ======================= */
 #gallery{
@@ -414,6 +371,37 @@ nav a:hover{
   display:grid;
   grid-template-columns:repeat(3,1fr);
   gap:18px;
+}
+
+.gallery-entry{
+  min-width:0;
+}
+
+.gallery-entry .gallery-item{
+  width:100%;
+  display:block;
+}
+
+.pending-photo{
+  display:grid;
+  place-content:center;
+  gap:4px;
+  aspect-ratio:1;
+  border:1px dashed #ba8e98;
+  border-radius:18px;
+  background:#fff5f0;
+  text-align:center;
+  color:#66404d;
+}
+
+.pending-photo small{
+  font-size:0.8rem;
+}
+
+.gallery-entry figcaption{
+  padding:8px 4px 0;
+  color:#493c3c;
+  font-size:0.94rem;
 }
 
 .gallery-item{
@@ -501,7 +489,6 @@ nav a:hover{
 
 /* shared hover depth system */
 .card,
-.price,
 .gallery-item,
 .contact{
   transition:transform .3s ease, box-shadow .3s ease;
@@ -540,9 +527,6 @@ nav a{
   font-size:14px;
 }
 
-  #contact .grid{
-    grid-template-columns:1fr;
-  }
 }
 
 
@@ -562,13 +546,17 @@ nav a{
 
 .about-grid{
   display:grid;
-  grid-template-columns:0.9fr 1.1fr;
+  max-width:900px;
+  grid-template-columns:minmax(0,206px) minmax(0,1fr);
   gap:40px;
   align-items:center;
 }
 
 .about-photo img{
-  width:100%;
+  width:206px;
+  max-width:100%;
+  height:auto;
+  margin-inline:auto;
   border-radius:28px;
   box-shadow:0 20px 50px rgba(0,0,0,0.18);
   display:block;
@@ -582,16 +570,6 @@ nav a{
   box-shadow:0 15px 40px rgba(0,0,0,0.08);
 }
 
-.about-badge{
-  display:inline-block;
-  background:rgba(255,122,151,0.16);
-  color:#ff5f82;
-  padding:8px 14px;
-  border-radius:999px;
-  font-weight:700;
-  margin-bottom:14px;
-}
-
 .about-content h1{
   font-size:2.5rem;
   margin-bottom:16px;
@@ -600,37 +578,6 @@ nav a{
 .about-content p{
   color:#444;
   margin-bottom:14px;
-}
-
-.about-cards{
-  display:grid;
-  grid-template-columns:repeat(3,1fr);
-  gap:14px;
-  margin:24px 0;
-}
-
-.about-card{
-  background:rgba(255,255,255,0.7);
-  padding:18px;
-  border-radius:18px;
-  text-align:center;
-  border:1px solid rgba(255,255,255,0.5);
-}
-
-.about-card i{
-  color:#ff7a97;
-  font-size:24px;
-  margin-bottom:10px;
-}
-
-.about-card h3{
-  font-size:1rem;
-  margin-bottom:6px;
-}
-
-.about-card p{
-  font-size:0.9rem;
-  margin:0;
 }
 
 @media(max-width:768px){
@@ -644,10 +591,6 @@ nav a{
 
   .about-content{
     padding:24px;
-  }
-
-  .about-cards{
-    grid-template-columns:1fr;
   }
 
   .about-content h1{
