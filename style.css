@@ -19,7 +19,7 @@ body{
   background:#fffaf3;
   color:#222;
   line-height:1.6;
-  background-image: url("img/background.png");
+  background-image: url("img/background.webp");
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
@@ -46,7 +46,7 @@ body{
 
   background-image:
     linear-gradient(rgba(17,17,17,0.78), rgba(17,17,17,0.78)),
-    url("img/header-footer-bg.png");
+    url("img/header-footer-bg.webp");
   background-size:cover;
   background-position:center;
   background-repeat:no-repeat;
@@ -252,7 +252,7 @@ main{ flex:1 0 auto; }
   text-align:center;
   border-radius:24px;
   color:#fff;
-  background:linear-gradient(rgba(24,13,14,.82),rgba(24,13,14,.86)), url("img/Lovely-contact.png") center / cover;
+  background:linear-gradient(rgba(24,13,14,.82),rgba(24,13,14,.86)), url("img/Lovely-contact.webp") center / cover;
 }
 .contact-panel h1{ font-size:clamp(2rem,4vw,3rem); line-height:1.14; }
 .contact-panel p{ max-width:42ch; margin:18px auto 24px; }
@@ -263,7 +263,7 @@ main{ flex:1 0 auto; }
 .footer{
   background-image:
     linear-gradient(rgba(15,15,15,0.72), rgba(15,15,15,0.72)),
-    url("img/header-footer-bg.png");
+    url("img/header-footer-bg.webp");
 
   background-size:cover;
   background-position:center;
